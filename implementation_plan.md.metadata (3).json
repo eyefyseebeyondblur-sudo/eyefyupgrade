@@ -1,0 +1,6 @@
+{
+  "summary": "Optimization and debugging implementation plan for EYEFY Parisian Atelier covering calm editorial motion, smooth page and modal/drawer transitions, compositor-only scroll animations, mobile 44px touch targets, LCP image preloading and idle video warming, and cleanup of console warnings, scroll-lock leaks, uncleaned timers, and broken placeholder links while preserving the current visual design.",
+  "updatedAt": "2026-12-05T17:40:53.715700761Z",
+  "requestFeedback": true,
+  "userFacing": true
+}
